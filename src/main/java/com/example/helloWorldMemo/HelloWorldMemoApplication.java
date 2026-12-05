@@ -9,5 +9,5 @@ public class HelloWorldMemoApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(HelloWorldMemoApplication.class, args);
 	}
-	
+
 }
